@@ -9,9 +9,6 @@
  */
 public class Increment {
      public static void main(String[] args) {
-        int angka = 5;
         
-        System.out.println("Sebelum increment : " + angka);
-         System.out.println("Setelah increment : " + ++angka);
      }
 }
